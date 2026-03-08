@@ -1,0 +1,131 @@
+<!doctype html>
+<html  data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payoo | payment</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+
+    <!-- Tailwind and DaisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <style>
+        *{
+            font-family: "Outfit", sans-serif;
+
+        }
+        /* theme */
+          
+ 
+    </style>
+  </head>
+  <body class="max-w-md bg-base-200 min-h-screen mx-auto">
+    <header class="borde">
+        <div class="dropdown ">
+  <div tabindex="0" role="button" class="btn m-1">
+    Theme
+    <svg
+      width="12px"
+      height="12px"
+      class="inline-block h-2 w-2 fill-current opacity-60"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 2048 2048">
+      <path d="M1799 349l242 241-1017 1017L7 590l242-241 775 775 775-775z"></path>
+    </svg>
+  </div>
+  <ul tabindex="-1" class="dropdown-content bg-base-300 rounded-box z-1 w-52 p-2 bg-transparent">
+    <li>
+      <input
+        type="radio"
+        name="theme-dropdown"
+        class="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+        aria-label="Default"
+        value="default" />
+    </li>
+    <li>
+      <input
+        type="radio"
+        name="theme-dropdown"
+        class="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+        aria-label="Retro"
+        value="retro" />
+    </li>
+    <li>
+      <input
+        type="radio"
+        name="theme-dropdown"
+        class="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+        aria-label="Cyberpunk"
+        value="cyberpunk" />
+    </li>
+    <li>
+      <input
+        type="radio"
+        name="theme-dropdown"
+        class="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+        aria-label="Valentine"
+        value="valentine" />
+    </li>
+    <li>
+      <input
+        type="radio"
+        name="theme-dropdown"
+        class="theme-controller w-full btn btn-sm btn-block btn-ghost justify-start"
+        aria-label="Aqua"
+        value="aqua" />
+    </li>
+  </ul>
+</div>
+    </header>
+    <!-- log in page logo -->
+        <img class="mx-auto pt-32" src="./assets/Logo-full.png" alt=""> 
+    
+     <!--log in page form  -->
+     <div class="pt-9 max-w-[402px] mx-auto ">
+        <div class="card bg-[#FFFFFF] w-full max-w-sm shrink-0  mx-auto rounded-[24px]">
+      <div class="card-body mx-auto">
+        <fieldset class="fieldset max-w-[338px]">
+            <!-- inputs -->
+          <div class="">
+            <label class="label mb-3 text-[#080808]">Mobile Number</label>
+
+        <input  id="input-number" type="email" class="input rounded-full  mx-auto mb-4 bg-[#F4F5F7] border-none w-full" placeholder="Enter your number" />
+
+          <label class="label mb-3 text-[#080808]">4 Digit Pin</label>
+
+          
+
+          <input maxlength="4" minlength="4" id="input-pin" type="password" class="input rounded-full  mx-auto bg-[#F4F5F7] border-none w-full" placeholder="Enter 4 Digit Pin" />
+        </div>
+        <button id="input-btn" class="btn  btn-primary  rounded-full mt-4">Login</button>
+        </fieldset>
+      </div>
+    
+
+     </div>
+     <script src="./js/login.js"></script>
+     
+    
+  </body>
+</html>
